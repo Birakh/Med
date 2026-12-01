@@ -1,7 +1,6 @@
-
 application:
   name: MEDALLIONNET
-  version: "2.0.0"
+  version: "2.2.0"
   environment: development
 
 diagnostics:
@@ -9,13 +8,40 @@ diagnostics:
   tls_host: "example.com"
   timeout: 8
 
-network:
-  passive_by_default: true
+assessment:
+  default_profile: basic
+  traffic_budget: low
+  require_preflight: true
+  require_confirmation: true
+  management_report: true
 
-lab:
-  host: "127.0.0.1"
-  port: 8765
+traffic_limits:
+  low:
+    max_http_requests: 10
+    max_dns_queries: 5
+    max_new_connections: 5
+    max_bytes: 1048576
+    max_duration_seconds: 120
+
+  moderate:
+    max_http_requests: 30
+    max_dns_queries: 15
+    max_new_connections: 15
+    max_bytes: 5242880
+    max_duration_seconds: 300
+
+  controlled:
+    max_http_requests: 100
+    max_dns_queries: 50
+    max_new_connections: 50
+    max_bytes: 20971520
+    max_duration_seconds: 900
+
+scheduler:
+  enabled: true
+  mode: lab_only
+  record_user_think_time: true
 
 reporting:
   directory: reports
-  format: json
+  management_directory: reports/management
