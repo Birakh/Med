@@ -1,0 +1,21 @@
+
+application:
+  name: MEDALLIONNET
+  version: "2.0.0"
+  environment: development
+
+diagnostics:
+  connectivity_url: "https://connectivitycheck.gstatic.com/generate_204"
+  tls_host: "example.com"
+  timeout: 8
+
+network:
+  passive_by_default: true
+
+lab:
+  host: "127.0.0.1"
+  port: 8765
+
+reporting:
+  directory: reports
+  format: json
