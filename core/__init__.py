@@ -1,0 +1,2 @@
+
+# MEDALLIONNET core package
