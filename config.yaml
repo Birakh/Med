@@ -1,6 +1,6 @@
 application:
   name: MEDALLIONNET
-  version: "2.2.0"
+  version: "2.2.1"
   environment: development
 
 diagnostics:
@@ -22,14 +22,12 @@ traffic_limits:
     max_new_connections: 5
     max_bytes: 1048576
     max_duration_seconds: 120
-
   moderate:
     max_http_requests: 30
     max_dns_queries: 15
     max_new_connections: 15
     max_bytes: 5242880
     max_duration_seconds: 300
-
   controlled:
     max_http_requests: 100
     max_dns_queries: 50
@@ -42,6 +40,12 @@ scheduler:
   mode: lab_only
   record_user_think_time: true
 
+lab:
+  host: "127.0.0.1"
+  port: 8765
+
 reporting:
   directory: reports
   management_directory: reports/management
+  event_log: reports/events.jsonl
+  evidence_database: reports/evidence.sqlite3

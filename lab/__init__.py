@@ -1,2 +1,1 @@
-
-# MEDALLIONNET laboratory package
+"""Isolated local laboratory services."""

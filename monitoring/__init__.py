@@ -1,1 +1,1 @@
-# MEDALLIONNET monitoring package
+"""Monitoring evidence and preflight modules."""

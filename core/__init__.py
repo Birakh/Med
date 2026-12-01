@@ -1,2 +1,1 @@
-
-# MEDALLIONNET core package
+"""Core diagnostics and execution controls."""

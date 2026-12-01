@@ -1,2 +1,1 @@
-
-# MEDALLIONNET security package
+"""Security assessment modules."""

@@ -1,1 +1,1 @@
-# MEDALLIONNET behavior package
+"""Controlled lab behavior helpers."""

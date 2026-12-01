@@ -1,1 +1,1 @@
-# MEDALLIONNET reporting package
+"""Evidence and report generation."""
